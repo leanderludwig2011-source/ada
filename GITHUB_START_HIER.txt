@@ -1,0 +1,19 @@
+AUTO OBSIDIAN SURROUND, Minecraft Java 1.21.11 / Fabric
+
+WICHTIG: DIE ZIP ENTPACKEN UND DIE DATEIEN INS GITHUB-REPO HOCHLADEN.
+
+Dateiname des Workflows:
+.github/workflows/build.yml
+
+Du brauchst:
+- build.gradle
+- gradle.properties
+- settings.gradle
+- src/main/java/de/autosurround/AutoSurroundClient.java
+- src/main/resources/fabric.mod.json
+- .github/workflows/build.yml
+
+Nach Commit changes: Actions -> AutoObsidianSurround Fabric JAR bauen.
+Nach gruenem Haken: Artifacts -> AutoObsidianSurround-JAR herunterladen, ZIP entpacken, JAR in mods.
+Taste G aktiviert/deaktiviert Surround.
+Kein universeller Anti-Cheat-Bypass; normale Minecraft-Platzierungen.

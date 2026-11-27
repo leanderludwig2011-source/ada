@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "auto_obsidian_surround",
+  "version": "${version}",
+  "name": "Auto Obsidian Surround",
+  "description": "Clientseitiger Obsidian-Surround mit gültigen Vanilla-Blockinteraktionen.",
+  "authors": [
+    "AutoObsidianSurround Projekt"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.autosurround.AutoSurroundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
